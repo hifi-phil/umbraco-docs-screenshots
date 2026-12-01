@@ -11,3 +11,11 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+ModelsBuilderDashboard.png         # already current Bellissima UI (v18.1.2); not stale (discovery run 01-12-2026)
+Eye-Dropper-Color-Picker-Content.png # already current Bellissima UI; not stale (discovery run 01-12-2026)
+imageCropper-focalpoint.png        # already current Bellissima UI; not stale (discovery run 01-12-2026)
+composition-view.png               # already current Bellissima UI; not stale (discovery run 01-12-2026)
+removing-partials.png              # already current Bellissima UI; not stale (discovery run 01-12-2026)
+user-panel.jpg                     # already current Bellissima UI; not stale (discovery run 01-12-2026)
+splitview-editing-v15.png          # already current Bellissima UI; not stale (discovery run 01-12-2026)
+search-bar-v14.png                 # already current Bellissima UI; not stale (discovery run 01-12-2026)
