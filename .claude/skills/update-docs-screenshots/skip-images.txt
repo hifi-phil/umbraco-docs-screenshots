@@ -11,3 +11,13 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+Created-partial-view.png           # v18 partial view editor already shows current UI (discovery run 02-12-2026)
+Multi-Url-Picker-DataType.png      # already current UI (discovery run 02-12-2026)
+log-viewer.png                     # already current UI (discovery run 02-12-2026)
+examine-management-product-index.png # already current UI (discovery run 02-12-2026)
+element-permissions.png            # already current UI (discovery run 02-12-2026)
+BlockListEditor_BlockPicker_simplesetup.png # already current UI (discovery run 02-12-2026)
+BlockGridEditor_Configuration.png  # already current UI (discovery run 02-12-2026)
+add-property.png                   # already current UI (discovery run 02-12-2026)
+2fa-member-backoffice.png          # already current UI (discovery run 02-12-2026)
+1-addinghostnames.png              # Umbraco Cloud screen, not reproducible on vanilla CMS (discovery run 02-12-2026)
