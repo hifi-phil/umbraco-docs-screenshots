@@ -11,3 +11,6 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+simple-content-tree.png            # already shows current v18 UI (tab bar, tree) (discovery run 03-12-2026)
+Docs_tab.png                       # Storybook screen, not the backoffice (discovery run 03-12-2026)
+failed_healthcheck_folder_permissions.png # needs a failing permissions health check, not reproducible locally (discovery run 03-12-2026)
