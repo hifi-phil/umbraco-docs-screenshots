@@ -11,3 +11,5 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+suggestion-editor-backoffice_2.png # custom 'Suggestions' property editor example, not on a vanilla CMS (discovery run 04-12-2026)
+enable-2fa.jpg                     # needs a configured Google Authenticator 2FA provider, not available on vanilla demo instance (discovery run 04-12-2026)
