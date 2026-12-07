@@ -11,3 +11,8 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+create-member-group.png            # Already current Bellissima UI; recapture is near-identical (discovery run 07-12-2026)
+viewing-contact-us.png             # Already current Bellissima UI (discovery run 07-12-2026)
+restrict-content-access.png        # Already current Bellissima UI (discovery run 07-12-2026)
+backoffice-overview-customizations.png # Already current Bellissima UI, hand-annotated overlay (discovery run 07-12-2026)
+Color-Picker-Content.png           # Already current Bellissima UI (discovery run 07-12-2026)
