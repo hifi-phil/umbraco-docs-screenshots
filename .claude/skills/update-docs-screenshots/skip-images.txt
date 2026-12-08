@@ -11,3 +11,18 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+sections-assigning.png             # already current Bellissima UI (discovery run 08-12-2026)
+create-webhook.png                 # already current Bellissima UI (discovery run 08-12-2026)
+empty-homepage-template.png        # already current Bellissima UI (discovery run 08-12-2026)
+Textarea-Setup.png                 # already current Bellissima UI (discovery run 08-12-2026)
+RadioButton-List-Content.png       # already current Bellissima UI (discovery run 08-12-2026)
+Feature-Content.png                # already current Bellissima UI (discovery run 08-12-2026)
+content-picker-property.png        # already current Bellissima UI (discovery run 08-12-2026)
+configure-2fa.jpg                  # already current Bellissima UI (discovery run 08-12-2026)
+Label-Content-v8.png               # already current Bellissima UI despite old version marker (discovery run 08-12-2026)
+query-v9.png                       # already current Bellissima UI despite old version marker (discovery run 08-12-2026)
+articles-item-template-v9.png      # already current Bellissima UI despite old version marker (discovery run 08-12-2026)
+EmailAddress-Content-v10.png       # already current Bellissima UI despite old version marker (discovery run 08-12-2026)
+sort-items-v9.png                  # already current Bellissima UI despite old version marker (discovery run 08-12-2026)
+Content-Picker-Content-v10.png     # already current Bellissima UI despite old version marker (discovery run 08-12-2026)
+Move-media-location-v9.png         # already current Bellissima UI despite old version marker (discovery run 08-12-2026)
