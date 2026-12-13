@@ -11,3 +11,11 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+enable-vary-by-culture.png         # v18 Document Type Settings tab already shows the current UI chrome (discovery run 13-12-2026)
+markdown-property-description.png  # already current v18 UI (discovery run 13-12-2026)
+image (8).png                      # already current v18 UI (Document Type Structure tab) (discovery run 13-12-2026)
+list-of-partial-views.png          # already current v18 UI (discovery run 13-12-2026)
+Member-Picker-DataType.png         # already current v18 UI (discovery run 13-12-2026)
+emailaddress-datatype.png          # already current v18 UI (discovery run 13-12-2026)
+granular-user-permissions-ui-custom.png # already current v18 UI (discovery run 13-12-2026)
+Date-time-picker-v16.png           # already current v18 UI (discovery run 13-12-2026)
