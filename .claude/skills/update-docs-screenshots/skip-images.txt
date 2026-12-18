@@ -11,3 +11,13 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+collection-label-template.png      # Already current v18 UI (data type config card with dashed Choose button) (discovery run 18-12-2026)
+disable-2fa.jpg                    # Already current UI (slide-over modal); needs 2FA provider setup (discovery run 18-12-2026)
+Member-Group-Picker-Content.png    # Already current Bellissima UI (discovery run 18-12-2026)
+numeric-content.png                # Already current UI; plain property field (discovery run 18-12-2026)
+container.png                      # Already current v17/v18 UI (discovery run 18-12-2026)
+dictionary-items-import.png        # Already current UI (discovery run 18-12-2026)
+fileupload-content-empty.png       # Already current UI (discovery run 18-12-2026)
+date-only-editor-open.png          # Already current UI (native date picker) (discovery run 18-12-2026)
+examine-management-search-field.png # Already current v17/v18 UI (discovery run 18-12-2026)
+add-on-sections.png                # Already current UI top navigation (discovery run 18-12-2026)
