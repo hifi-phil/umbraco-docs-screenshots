@@ -11,3 +11,10 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+create-member-group-step-2.png     # Already current v18 UI (top section tabs match live backoffice); not stale (discovery run 20-12-2026)
+creating-stylesheet.png            # Already current v18 UI; not stale (discovery run 20-12-2026)
+articles-item.png                  # Already current v18 UI; not stale (discovery run 20-12-2026)
+create-sitemap-settings-composition.png # Already current v18 UI; not stale (discovery run 20-12-2026)
+create-register-login-page.png     # Already current v18 UI; not stale (discovery run 20-12-2026)
+Name-Content-Template-DB.png       # Already current v18 UI; not stale (discovery run 20-12-2026)
+external-preview-option.png        # Already current v18 UI; not stale (discovery run 20-12-2026)
