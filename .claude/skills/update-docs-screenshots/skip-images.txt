@@ -11,3 +11,11 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+Restore-MediaItem.png              # Already current Bellissima UI, not stale (discovery run 21-12-2026)
+Link-to-Media-File.png             # Already current UI, not stale (discovery run 21-12-2026)
+Textbox-Setup.png                  # Already current UI, not stale (discovery run 21-12-2026)
+removing-media.png                 # Already current UI, not stale (discovery run 21-12-2026)
+hover-over.png                     # Cropped media thumbnail, already current UI (discovery run 21-12-2026)
+homepage-document-type-with-properties.png # Already current UI, not stale (discovery run 21-12-2026)
+elements-allow-in-library.png      # Already current UI, not stale (discovery run 21-12-2026)
+installing-umbraco.png             # Install screen, already current UI (discovery run 21-12-2026)
