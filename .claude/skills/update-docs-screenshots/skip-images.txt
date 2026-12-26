@@ -11,3 +11,12 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+removing-datatypes.png             # already shows current backoffice UI (top section nav, Bellissima tree) (discovery run 26-12-2026)
+MediaPicker-DataType.png           # already shows current Bellissima data type workspace (discovery run 26-12-2026)
+Slider-Content-Example-no-range.PNG # already shows current Bellissima slider property editor (discovery run 26-12-2026)
+suggestion-editor-config_3.png     # already current UI; custom package example, not a stock screen (discovery run 26-12-2026)
+Code-Editor-definition-example.png # already shows current Bellissima data type workspace (discovery run 26-12-2026)
+ModelsBuilderDisabledOnProduction.png # shows a Deploy tab (Cloud/Deploy feature), not reproducible on vanilla CMS (discovery run 26-12-2026)
+localization-document-editor-v15.png # already current Bellissima UI; v15 marker is not stale (discovery run 26-12-2026)
+responsivePreview-v9.png           # already shows current preview-mode UI (discovery run 26-12-2026)
+imageCropper-upload-v8.png         # already shows current Bellissima upload field (discovery run 26-12-2026)
