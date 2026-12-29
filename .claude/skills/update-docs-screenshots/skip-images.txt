@@ -11,3 +11,11 @@ sensitive-data-hidden-v8.png       # same family as sensitive-data-user-group-v8
 v7-content.png                     # deliberately a v7 shot in the migrate-to-8 article
 User_Type_v13.png                  # Google Cloud console screen, not the backoffice
 Typeahead-v8.png                   # v18 run found no tag suggestion dropdown to reproduce — re-check by hand, remove this line if one exists
+DeliveryAPIContentIndex.png        # Already current Bellissima UI (v18 Examine Management looks the same); not pre-v14 (discovery run 29-12-2026)
+sort-children.png                  # Already current Bellissima UI (discovery run 29-12-2026)
+BlockGridEditor_AreasConfigurationAdvanced.png # Already current Bellissima UI (discovery run 29-12-2026)
+rte-tiptap-statusbar.png           # Already current Bellissima UI (discovery run 29-12-2026)
+creating-a-property-editor-trim.png # Already current Bellissima UI (discovery run 29-12-2026)
+homepage-allowed-child.png         # Already current Bellissima UI (discovery run 29-12-2026)
+prevent-cleanup.png                # Already current Bellissima UI (shows Workflow tab from an add-on) (discovery run 29-12-2026)
+app-plugins-content.png            # Windows Explorer screenshot, not the backoffice (discovery run 29-12-2026)
